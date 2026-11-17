@@ -6,10 +6,25 @@
 The user will say things like:
 - "Commit this"
 - "Push this"
+- "ACP" (shorthand — see [ACP Shortcut](#acp-shortcut-audit--commit--push))
 - "Is this ready to commit?"
 - "Before I push..."
 
 ## Rules for AI Agents
+
+### ACP Shortcut (Audit → Commit → Push)
+When the user mentions **"ACP"** in a commit/push context, it is shorthand for the full chain:
+
+| Step | Action |
+|------|--------|
+| **A** — Audit | Run the `security-audit` playbook (secrets, PII, build artifacts, git hygiene) |
+| **C** — Commit | Stage changes, follow Conventional Commits, no attribution trailers |
+| **P** — Push | Push to the remote |
+
+Rules:
+- "ACP" counts as the explicit user instruction for commit **and** push — no separate confirmation gate between steps
+- Audit runs **first**; if a real secret or critical issue is found, **stop** and report it — do not commit or push
+- All other rules still apply: agent-dir `.gitignore` check, conventional commit format, no attribution trailers, signing preference
 
 ### NEVER Auto-Commit or Auto-Push
 - Stage changes with `git add` only when the user explicitly asks
