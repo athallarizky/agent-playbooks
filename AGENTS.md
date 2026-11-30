@@ -66,6 +66,8 @@ agent-playbooks/
     SKILL.md        ← playbook: clean up, format, and de-noise pasted web clipper markdown
   cross-lang-analogy/
     SKILL.md        ← playbook: explain new programming languages via analogies from familiar ones
+  orca-provider-switcher/
+    SKILL.md        ← playbook: switch the Claude profile Orca spawns across providers/profiles
 ```
 
 

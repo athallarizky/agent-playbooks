@@ -19,6 +19,7 @@ agent-playbooks/
   cross-lang-analogy/SKILL.md          ← Explain new programming languages via analogies from familiar ones
   gh-incident-response/SKILL.md        ← GitHub compromise response: detect → contain → recover → verify
   gh-incident-response/scripts/        ← Reusable scripts (event capture, IOC scan, ref restore, marker cleanup)
+  orca-provider-switcher/SKILL.md      ← Switch Orca's spawned Claude across profiles without breaking launches/chats
 ```
 
 ## How It Works
@@ -45,6 +46,7 @@ SKILL.md files act as **briefing documents** for agents. The agent reads the SKI
 | `pasted-content-cleanup` | Clean up, format, and remove noise from content clipped/pasted from web extensions (e.g. webpage-to-md) without losing core content |
 | `cross-lang-analogy` | Explain new programming language syntax and paradigms via 1-to-1 analogies from familiar languages |
 | `gh-incident-response` | Full response playbook for GitHub account/repo compromise — evidence capture, attribution, containment gates, ref restore, marker cleanup, and verification (with reusable scripts) |
+| `orca-provider-switcher` | Switch the Claude profile Orca spawns (e.g. zai-claude → 9router-claude) — real-PATH wrapper, live settings override, transcript migration, symptom→cause diagnostics |
 
 More coming soon.
 
