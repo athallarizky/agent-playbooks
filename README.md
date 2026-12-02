@@ -14,6 +14,7 @@ agent-playbooks/
   sprint-driven-development/SKILL.md   ← Structured sprint workflow for AI-agent-driven projects
   repo-triage/SKILL.md                 ← Fast malware/supply-chain scan for newly cloned repos
   concept-lab/SKILL.md                 ← Learn engineering concepts via small hands-on experiments
+  codebase-tour/SKILL.md               ← Guided, evidence-first feature-by-feature tour of any repo (built for lightweight models)
   handbook-workflow/SKILL.md           ← Centralized docs management, symlink sync, zero-leakage
   pasted-content-cleanup/SKILL.md      ← Clean up, format, and de-noise pasted web clipper markdown
   cross-lang-analogy/SKILL.md          ← Explain new programming languages via analogies from familiar ones
@@ -42,6 +43,7 @@ SKILL.md files act as **briefing documents** for agents. The agent reads the SKI
 | `sprint-driven-development` | Structured sprint workflow: discovery → planning → phased execution → retro, with full traceability and LLM delegation support |
 | `repo-triage` | Fast static scan of a newly cloned repo for malware, obfuscation, malicious scripts, network exfiltration, and supply-chain risks |
 | `concept-lab` | Turn engineering concepts into small learning projects — understand → analogy → build → experiment → compare alternatives → break it → reflect |
+| `codebase-tour` | Guided learning tour of any repo — silent survey → e2e feature map with options → one deep-dive per message (live evidence, path:line refs, hands-on, checkpoint grading). Written for lightweight models: prescriptive templates, anti-hallucination rules |
 | `handbook-workflow` | Centralized documentation management — co-locate sprint docs/findings in projects, zero-leakage symlink, and version control in engineering-handbook |
 | `pasted-content-cleanup` | Clean up, format, and remove noise from content clipped/pasted from web extensions (e.g. webpage-to-md) without losing core content |
 | `cross-lang-analogy` | Explain new programming language syntax and paradigms via 1-to-1 analogies from familiar languages |
