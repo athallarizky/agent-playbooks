@@ -68,6 +68,8 @@ agent-playbooks/
     SKILL.md        ← playbook: explain new programming languages via analogies from familiar ones
   orca-provider-switcher/
     SKILL.md        ← playbook: switch the Claude profile Orca spawns across providers/profiles
+  obsidian-valet/
+    SKILL.md        ← playbook: headless Obsidian vault operations via CLI + AppleScript (no focus stealing)
 ```
 
 
