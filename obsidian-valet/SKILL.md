@@ -61,6 +61,7 @@ const run = async (cmd: string) =>
 
 - `JSON.stringify` produces the AppleScript string literal — it handles all quote/backslash escaping. Never hand-concatenate content into the shell string.
 - Any harness channel that runs `do shell script` headlessly is equivalent (e.g. `osascript -e 'do shell script "..."'` when a shell exists).
+- This is a specialization of the generic **`computer-use-quiet-shell`** playbook — see it for PATH hygiene, stderr/exit-code capture, and multi-step shell state.
 
 ### 4. Common operations
 

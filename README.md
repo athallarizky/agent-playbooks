@@ -22,6 +22,7 @@ agent-playbooks/
   gh-incident-response/scripts/        ← Reusable scripts (event capture, IOC scan, ref restore, marker cleanup)
   orca-provider-switcher/SKILL.md      ← Switch Orca's spawned Claude across profiles without breaking launches/chats
   obsidian-valet/SKILL.md              ← Operate Obsidian vaults headlessly via the CLI + AppleScript do shell script (no focus stealing)
+  computer-use-quiet-shell/SKILL.md    ← Generic transport: run shell commands from computer-use agents with no window and no focus steal
 ```
 
 ## How It Works
@@ -51,6 +52,7 @@ SKILL.md files act as **briefing documents** for agents. The agent reads the SKI
 | `gh-incident-response` | Full response playbook for GitHub account/repo compromise — evidence capture, attribution, containment gates, ref restore, marker cleanup, and verification (with reusable scripts) |
 | `orca-provider-switcher` | Switch the Claude profile Orca spawns (e.g. zai-claude → 9router-claude) — real-PATH wrapper, live settings override, transcript migration, symptom→cause diagnostics |
 | `obsidian-valet` | Read/write Obsidian vaults from any agent session without opening windows — AppleScript `do shell script` transport, vault discovery (ask, never guess), timeout-wrapped calls, read-back verification |
+| `computer-use-quiet-shell` | The generic transport behind `obsidian-valet`: let a computer-use agent run any CLI headlessly via AppleScript `do shell script` — absolute-path hygiene, stdin/timeout guards, symptom→cause diagnostics |
 
 More coming soon.
 

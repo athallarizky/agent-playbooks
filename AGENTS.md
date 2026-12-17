@@ -70,6 +70,8 @@ agent-playbooks/
     SKILL.md        ← playbook: switch the Claude profile Orca spawns across providers/profiles
   obsidian-valet/
     SKILL.md        ← playbook: headless Obsidian vault operations via CLI + AppleScript (no focus stealing)
+  computer-use-quiet-shell/
+    SKILL.md        ← playbook: generic headless shell channel for computer-use agents (do shell script)
 ```
 
 
